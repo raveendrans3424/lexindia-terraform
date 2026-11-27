@@ -1,0 +1,23 @@
+# Terraform state files (contain sensitive data)
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+
+# Variables file (contains passwords & API keys)
+terraform.tfvars
+*.auto.tfvars
+
+# SSH keys
+*.pem
+*.ppk
+*.pub
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/

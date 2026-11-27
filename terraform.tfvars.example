@@ -1,0 +1,32 @@
+# ============================================================
+# terraform.tfvars.example
+# Copy this to terraform.tfvars and fill in your values
+# NEVER commit terraform.tfvars to GitHub!
+# ============================================================
+
+aws_region    = "ap-south-1"
+domain        = "lexindia.online"
+key_pair_name = "lexindia-key"
+
+# Path to your SSH public key
+# Generate with: ssh-keygen -t rsa -b 4096 -f lexindia-key
+# Then use the .pub file path below
+public_key_path = "~/.ssh/lexindia-key.pub"
+
+# MySQL password (choose a strong one)
+db_password = "YourStrongPassword123!"
+
+# Generate these with:
+# python3 -c "import secrets; print(secrets.token_hex(32))"
+jwt_secret          = "paste_64_char_hex_here"
+file_encryption_key = "paste_different_64_char_hex_here"
+
+# API Keys (get from respective platforms)
+groq_api_key      = "gsk_your_groq_key"
+gemini_api_key    = "your_gemini_key"
+indian_kanoon_key = "your_indian_kanoon_key"
+
+# AWS S3 (optional - for file uploads persistence)
+s3_access_key  = ""
+s3_secret_key  = ""
+s3_bucket_name = ""
